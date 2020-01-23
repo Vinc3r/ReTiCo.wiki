@@ -4,6 +4,6 @@
 
 ![thumbnail](https://raw.githubusercontent.com/Vinc3r/ReTiCo/master/_readmeAssets_/blender2.8-ui.png)
 
-1. [Installation](installation)
-2. Documentation
-3. Changelog
+1. [Installation](Installation)
+2. [Documentation](Documentation)
+3. [Changelog](Changelog)
