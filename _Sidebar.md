@@ -4,4 +4,8 @@
 
 # [Documentation](Documentation)
 
+- [Materials](Documentation#materials)
+- [Meshes](Documentation#meshes)
+- [UVs](Documentation#uvs)
+
 # [Changelog](Changelog)
