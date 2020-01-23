@@ -1,5 +1,3 @@
-# ReTiCo changelog
-
 ## [2019.11.17](https://github.com/Vinc3r/ReTiCo/releases/tag/v2019.11.17)
 
 Please search for "nothing-is-3D" in your addons list, if exists, delete it before installation.
