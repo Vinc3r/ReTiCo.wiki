@@ -21,7 +21,7 @@
             <img src="img/panel-materials_misc.png" alt="misc">
         </td>
         <td>
-            <strong>Misc<strong>: common operations
+            <strong>Misc</strong>: common operations
             <ul>
                 <li><strong>BackFace On/Off</strong>: toogle backface culling on <a href="https://docs.blender.org/manual/en/latest/render/eevee/materials/settings.html#backface-culling">materials settings</a>, also on viewport shading mode</li>
                 <li><strong>Blend Mode</strong>: detect if alpha is used, if so set <code>Alpha Blend</code> to <a href="https://docs.blender.org/manual/en/latest/render/eevee/materials/settings.html#blend-mode">materials settings</a>, <code>Opaque</code> if not</li>
@@ -35,7 +35,7 @@
             <img src="img/panel-materials_gltf.png" alt="glTF">
         </td>
         <td>
-            <strong>Mute textures except<strong>: mute texture nodes depending of your choice, especially useful for texture baking
+            <strong>Mute textures except</strong>: mute texture nodes depending of your choice, especially useful for texture baking
         </td>
     </tr>
     <tr>
@@ -43,10 +43,10 @@
             <img src="img/panel-materials_fix.png" alt="Fix">
         </td>
         <td>
-            <strong>Fix<strong>: help to avoid wrong setups
+            <strong>Fix</strong>: help to avoid wrong setups
             <ul>
-                <li><strong>Colorspace<strong>: set <code>sRGB<code> to albedo &amp; emissive, <code>Non-Color<code> to others</li>
-                <li><strong>UV links<strong>: check if <code>UV Map<code> &amp; <code>Normal Map<code> nodes are correctly linked to UV mesh channels. It detects Blender default, glTF, and <a href="UVs">ReTiCo</a> UV naming convention.</li>
+                <li><strong>Colorspace</strong>: set <code>sRGB</code> to albedo &amp; emissive, <code>Non-Color</code> to others</li>
+                <li><strong>UV links</strong>: check if <code>UV Map</code> &amp; <code>Normal Map</code> nodes are correctly linked to UV mesh channels. It detects Blender default, glTF, and <a href="UVs">ReTiCo</a> UV naming convention.</li>
             </ul>
         </td>
     </tr>
@@ -55,7 +55,7 @@
             <img src="img/panel-materials_reports.png" alt="Reports">
         </td>
         <td>
-            <strong>Report<strong>: help to find common material issues
+            <strong>Report</strong>: help to find common material issues
         </td>
     </tr>
 </table>
