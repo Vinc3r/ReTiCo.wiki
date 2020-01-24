@@ -10,7 +10,7 @@
     <td>
       <ul>
         <li>
-          **only selected**: apply Materials operations only on selected objects, or not
+          <strong>only selected</strong>: apply Materials operations only on selected objects, or not
         </li>
       </ul>
     </td>
