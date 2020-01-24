@@ -1,6 +1,8 @@
-![materials panel](img/panel-materials.png)
+Overview | Description
+--- | :---
+![global options](img/panel-materials_global-options.png) | - **only selected**: apply Materials operations only on selected objects, or not
+![global options](img/panel-materials_misc.png) | <ul><li>**BackFace On/Off**: toogle backface culling (on materials setting, and also on viewport shading mode)</li><li>**Blend Mode**: detect if alpha is used, if so set `Alpha Blend` to materials settings, `Opaque` if not</li></ul>
 
-- **BackFace On/Off**: toogle backface culling on materials setting, usefull in Look Dev viewport shading mode
 - **Activate texture node**:  set active texture node by type (albedo, ORM, Normal, Emissive), useful in Solid - Texture viewport mode
 - **Name from Object**: autoname materials using the following pattern `objName.matID.000`
 - **Report**: help user to find common material issues
