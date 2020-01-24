@@ -1,7 +1,19 @@
 <table>
   <tr>
-    <th>test</th>
-    <th>dfg</th>
+    <th>Overview</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <tr>
+      <img src="img/panel-materials_global-options.png" alt="global options">
+    </tr>
+    <tr>
+      <ul>
+        <li>
+          **only selected**: apply Materials operations only on selected objects, or not
+        </li>
+      </ul>
+    </tr>
   </tr>
 </table>
 
