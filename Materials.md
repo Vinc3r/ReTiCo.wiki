@@ -1,3 +1,5 @@
+![materials panel](../img/panel-materials.png)
+
   - **BackFace On/Off**: toogle backface culling on materials setting, usefull in Look Dev viewport shading mode
   - **Activate texture node**:  set active texture node by type (albedo, ORM, Normal, Emissive), useful in Solid - Texture viewport mode
   - **Name from Object**: autoname materials using the following pattern `objName.matID.000`
