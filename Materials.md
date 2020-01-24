@@ -4,7 +4,7 @@
   <th>Description</th>
 </tr>
 <tr>
-  <td><img src="img/panel-materials_global-options.png"></td>
+  <td style="padding:2px;"><img src="img/panel-materials_global-options.png"></td>
   <td>
     <ul>
       <li>**only selected**: apply Materials operations only on selected objects, or not</li>
