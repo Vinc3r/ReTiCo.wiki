@@ -1,4 +1,4 @@
-![meshes panel](../img/panel-meshes.png)
+![meshes panel](img/panel-meshes.png)
 
 - **Transfer names**: copy Object name to Mesh name
 - **Set autosmooth**: overwrite autosmooth value and delete custom normals
