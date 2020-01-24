@@ -4,16 +4,16 @@
     <th>Description</th>
   </tr>
   <tr>
-    <tr>
+    <td>
       <img src="img/panel-materials_global-options.png" alt="global options">
-    </tr>
-    <tr>
+    </td>
+    <td>
       <ul>
         <li>
           **only selected**: apply Materials operations only on selected objects, or not
         </li>
       </ul>
-    </tr>
+    </td>
   </tr>
 </table>
 
