@@ -1,19 +1,3 @@
-<table>
-<tr>
-  <th>Overview</th>
-  <th>Description</th>
-</tr>
-<tr>
-  <td style="padding:2px;"><img src="img/panel-materials_global-options.png"></td>
-  <td>
-    <ul>
-      <li>**only selected**: apply Materials operations only on selected objects, or not</li>
-    </ul>
-  </td>
-</tr>
-</table>
-
-
 Overview | Description
 --- | :---
 ![global options](img/panel-materials_global-options.png) | <ul><li>**only selected**: apply Materials operations only on selected objects, or not</li></ul>
