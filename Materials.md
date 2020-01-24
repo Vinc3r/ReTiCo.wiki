@@ -1,3 +1,4 @@
+<!-- I had to use html for readibility and table organization -->
 <table>
   <tr>
     <th>Overview</th>
