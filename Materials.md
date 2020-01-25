@@ -35,7 +35,7 @@
             <img src="img/panel-materials_gltf.png" alt="glTF">
         </td>
         <td>
-            <strong>Mute textures except</strong>: mute texture nodes depending of your choice, especially useful for texture baking
+            <strong>Mute textures except</strong>: mute texture nodes depending of your choice, especially useful for texture baking.
         </td>
     </tr>
     <tr>
@@ -55,7 +55,14 @@
             <img src="img/panel-materials_reports.png" alt="Reports">
         </td>
         <td>
-            <strong>Report</strong>: help to find common material issues
+            <strong>Report</strong>: help to find common material issues, shown on Info popup.
+            <ul>
+                <li><strong>update selection</strong>: reports will modify your selection when something is spotted.</li>
+                <li><strong>to clipboard</strong>: in addition to Info popup, reports will be available in your OS clipboard.</li>
+                <li><strong>no Mat</strong>: meshes without any materials.</li>
+                <li><strong>1+ Mat</strong>: meshes using multimaterials.</li>
+                <li><strong>Shared</strong>: meshes using instanced materials.</li>
+            </ul>
         </td>
     </tr>
 </table>
