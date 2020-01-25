@@ -32,6 +32,7 @@
         <td>
             <img src="img/panel-uvs_reports.png" alt="reports">
         </td>
+        <td>
             <strong>Report</strong>: help to find common UVs issues, shown on Info popup.
             <ul>
                 <li><strong>update selection</strong>: reports will modify your selection when something is spotted.</li>
