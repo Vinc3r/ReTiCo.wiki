@@ -29,7 +29,7 @@
                     <strong>Set autosmooth</strong>: overwrite autosmooth value, can delete custom normals if <strong>Delete custom normals</strong> is checked.
                 </li>
                 <li>
-                    <strong>Copy names to clipboard</strong>: as it says, send objects names to clipboard, using the following pattern: <code>"meshName", "meshName", "meshName", ...</code>.
+                    <strong>Copy names to clipboard</strong>: as it says, send objects names to clipboard, using the following pattern: <code>"meshName", "meshName", "meshName"</code>.
                 </li>
             </ul>
         </td>
