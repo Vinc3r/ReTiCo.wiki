@@ -49,3 +49,14 @@
         </td>
     </tr>
 </table>
+
+
+## Examples
+
+- Naming:
+
+![naming](img/examples/mesh-naming.gif)
+
+- Autosmooth:
+
+![autosmooth](img/examples/mesh-autosmooth.gif)

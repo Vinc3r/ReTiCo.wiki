@@ -43,3 +43,17 @@
         </td>
     </tr>
 </table>
+
+## Examples
+
+- Active UV:
+
+![active](img/examples/uv-active.gif)
+
+- Box mapping:
+
+![mapping](img/examples/uv-box-mapping.gif)
+
+- Naming:
+
+![naming](img/examples/uv-renaming-chans.gif)
