@@ -35,7 +35,7 @@
             <img src="img/panel-materials_gltf.png" alt="glTF">
         </td>
         <td>
-            <strong>Mute textures except</strong>: mute texture nodes depending of your choice, especially useful for texture baking. I except you to use [glTF material convention](https://docs.blender.org/manual/en/latest/addons/import_export/io_scene_gltf2.html).
+            <strong>Mute textures except</strong>: mute texture nodes depending of your choice, especially useful for texture baking. I except you to use <a href="https://docs.blender.org/manual/en/latest/addons/import_export/io_scene_gltf2.html">glTF material convention</a>.
         </td>
     </tr>
     <tr>
