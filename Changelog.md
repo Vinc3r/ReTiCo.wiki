@@ -1,4 +1,4 @@
-_Dev version of changelog is [available here](https://github.com/Vinc3r/ReTiCo/blob/master/changelog%20-%20in%20development.md)._
+_Changelog of in-dev version is [available here](https://github.com/Vinc3r/ReTiCo/blob/master/changelog%20-%20in%20development.md)._
 
 ## [2020.01.24](https://github.com/Vinc3r/ReTiCo/releases/tag/v2020.01.24)
 
