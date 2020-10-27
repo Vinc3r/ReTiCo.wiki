@@ -8,5 +8,5 @@ ReTiCo is now available in `3DView` » `Sidebar` » `ReTiCo` tab.
 
 ![install](img/install.png)
 
-As I develop mainly using last official Blender version, on activation you may seen this kind of warning: `This script was written Blender version 2.81.0 and migt not function (correctly), though it is enabled`.
+As I develop mainly using last stable Blender version, on activation you may seen this kind of warning: `This script was written Blender version 2.81.0 and might not function (correctly), though it is enabled`.
 Don't worry, it should be OK.
