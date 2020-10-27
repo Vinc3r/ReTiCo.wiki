@@ -1,5 +1,5 @@
 
-1. download [last version](https://github.com/Vinc3r/BlenderScripts/releases/latest)
+1. download [last version](https://github.com/Vinc3r/ReTiCo/releases/latest)
 2. in Blender go to *File* » *User Preferences* » *Add-ons* Tab
 3. remove previous installation if needed (search *retico* to easily find it)
 4. click on *Install...* button on select `retico_vXXXX.XX.XX.zip` file
