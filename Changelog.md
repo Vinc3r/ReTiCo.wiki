@@ -1,6 +1,6 @@
 _Changelog of in-dev version is [available here](https://github.com/Vinc3r/ReTiCo/blob/master/changelog%20-%20in%20development.md)._
 
-## [2021.02.21](https://github.com/Vinc3r/ReTiCo/releases/tag/v2021.02.2)
+## [2021.02.01](https://github.com/Vinc3r/ReTiCo/releases/tag/v2021.02.01)
 
 ### General
 
