@@ -4,13 +4,13 @@ _Changelog of in-dev version is [available here](https://github.com/Vinc3r/ReTiC
 
 ### General
 
-- New: detect if selection is empty while "only on selection" is active, and tell the user about the situation
 - New: UI is now splitted into sub-categories, allowing better navigation
+- New: detect if selection is empty while "only on selection" is active, and tell the user about the situation
 
 ### Materials
 
 - glTF workflow: allow to mute/unmute individual ORM channels
-    - if ORM is a unique image, ReTiCo unlink/link outputs from the SEPRGB node
+    - if ORM is a unique image, ReTiCo unlink/link outputs from the *Separate RGB* node
     - if ORM are separated images, ReTiCo just mute individual texture nodes
 - emissive texture node are detected more efficiently
 - *Active texture* category now have its own sub-panel
