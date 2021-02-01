@@ -1,4 +1,5 @@
 <!-- I had to use html for readibility and table organization -->
+
 <table>
     <tr>
         <th>Overview</th>
@@ -24,9 +25,20 @@
             <strong>Misc</strong>: common operations
             <ul>
                 <li><strong>BackFace On/Off</strong>: toogle backface culling on <a href="https://docs.blender.org/manual/en/latest/render/eevee/materials/settings.html#backface-culling">materials settings</a>, also on viewport shading mode</li>
-                <li><strong>Blend Mode</strong>: detect if alpha is used, if so set <code>Alpha Blend</code> to <a href="https://docs.blender.org/manual/en/latest/render/eevee/materials/settings.html#blend-mode">materials settings</a>, <code>Opaque</code> if not</li>
+                <li><strong>Detect Blend Mode</strong>: detect if alpha is used, if so set <code>Alpha Blend</code> to <a href="https://docs.blender.org/manual/en/latest/render/eevee/materials/settings.html#blend-mode">materials settings</a>, <code>Opaque</code> if not</li>
                 <li><strong>Name from Object</strong>: autoname materials using the following pattern <code>objName.matID.000</code></li>
-                <li><strong>Active texture node</strong>: set active texture node by type (albedo, ORM, Normal, Emissive), useful in Solid » Texture viewport mode, that's why you have a checkbox to autoset viewport shading</li>
+            </ul>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <img src="img/panel-materials_active-tex.png" alt="active texture">
+        </td>
+        <td>
+            <strong>Active Texture</strong>: set up active texture node
+            <ul>
+                <li><strong>Set viewport shading</strong>: configure viewport shading so as to actually see the active texture switching (set viewport shading to Solid > Texture color type)</li>
+                <li><strong>Albedo / ORM / [...]</strong>: try to detect if choosen texture type is in material nodes, and set the texture node active if so</li>
             </ul>
         </td>
     </tr>
@@ -35,7 +47,19 @@
             <img src="img/panel-materials_gltf.png" alt="glTF">
         </td>
         <td>
-            <strong>Mute textures except</strong>: mute texture nodes depending of your choice, especially useful for texture baking. I except you to use <a href="https://docs.blender.org/manual/en/latest/addons/import_export/io_scene_gltf2.html">glTF material convention</a>.
+            <strong>glTF workflow</strong>: help to handle glTF materials workflow
+            <ul>
+                <li><strong>Active textures nodes</strong>: mute/unmute texture nodes depending of your choice, especially useful for texture baking.</li>
+                <ul>
+                    <li><strong>ORM Chans</strong>:
+                        <ul>
+                            <li>if ORM is a unique image, ReTiCo unlink/link outputs from the <i>Separate RGB</i> node</li>
+                            <li>if ORM are separated images, ReTiCo just mute individual texture nodes</li>
+                        </ul>
+                    </li>
+                </ul>
+                <li><strong>Mute all / Unmute all</strong>: mute/unmute all textures nodes.</li>
+            </ul>
         </td>
     </tr>
     <tr>
@@ -66,6 +90,8 @@
         </td>
     </tr>
 </table>
+
+
 
 ## Examples
 

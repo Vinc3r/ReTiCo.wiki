@@ -1,5 +1,28 @@
 _Changelog of in-dev version is [available here](https://github.com/Vinc3r/ReTiCo/blob/master/changelog%20-%20in%20development.md)._
 
+## [2021.02.21](https://github.com/Vinc3r/ReTiCo/releases/tag/v2021.02.2)
+
+### General
+
+- New: detect if selection is empty while "only on selection" is active, and tell the user about the situation
+- New: UI is now splitted into sub-categories, allowing better navigation
+
+### Materials
+
+- glTF workflow: allow to mute/unmute individual ORM channels
+    - if ORM is a unique image, ReTiCo unlink/link outputs from the SEPRGB node
+    - if ORM are separated images, ReTiCo just mute individual texture nodes
+- emissive texture node are detected more efficiently
+- *Active texture* category now have its own sub-panel
+
+### Meshes
+
+- *autosmooth* function is now on the new *Normals* sub-panel
+- Custom Normals can now be batch deleted or added (below autosmooth function)
+- [Fix](https://github.com/Vinc3r/ReTiCo/issues/72): avoid UV naming issue
+- [Fix](https://github.com/Vinc3r/ReTiCo/issues/75): avoid potential mesh naming issue
+- [Fix](https://github.com/Vinc3r/ReTiCo/issues/66): transfer name doesn't crash when there isn't active object
+
 ## [2020.01.24](https://github.com/Vinc3r/ReTiCo/releases/tag/v2020.01.24)
 
 ### Misc

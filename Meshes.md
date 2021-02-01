@@ -1,4 +1,5 @@
 <!-- I had to use html for readibility and table organization -->
+
 <table>
     <tr>
         <th>Overview</th>
@@ -21,17 +22,28 @@
             <img src="img/panel-meshes_misc.png" alt="misc">
         </td>
         <td>
+            <strong>Misc</strong>: common operations.
             <ul>
                 <li>
-                    <strong>Transfer names</strong>: copy Object name to Mesh name.
-                </li>
-                <li>
-                    <strong>Set autosmooth</strong>: overwrite autosmooth value, can delete custom normals if <strong>Delete custom normals</strong> is checked.
+                    <strong>Transfer names</strong>: copy Object name to Mesh name, useful when using glTF.
                 </li>
                 <li>
                     <strong>Copy names to clipboard</strong>: as it says, send objects names to clipboard, using the following pattern: <code>"meshName", "meshName", "meshName"</code>.
                 </li>
             </ul>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <img src="img/panel-meshes_normals.png" alt="normals">
+        </td>
+        <td>
+            <strong>Normals</strong>: help batch some tasks about normals
+            <ul>
+                <li><strong>Set autosmooth</strong>: set up smooth shading &amp; autosmooth value.</li>
+                <li><strong>Custom normals</strong>: add or delete custom normals</li>
+            </ul>
+        </td>
         </td>
     </tr>
     <tr>
@@ -49,6 +61,7 @@
         </td>
     </tr>
 </table>
+
 
 
 ## Examples

@@ -1,4 +1,5 @@
 <!-- I had to use html for readibility and table organization -->
+
 <table>
     <tr>
         <th>Overview</th>
@@ -11,7 +12,7 @@
         <td>
             <ul>
                 <li>
-                    <strong>only selected</strong>: apply UVs operations only on selected objects, or not.
+                    <strong>only on selection</strong>: apply UVs operations only on selected objects, or not.
                 </li>
             </ul>
         </td>
@@ -21,6 +22,7 @@
             <img src="img/panel-uvs_misc.png" alt="misc">
         </td>
         <td>
+            <strong>Misc</strong>: common operations
             <ul>
                 <li><strong>Active 1 or 2</strong>: set UV chan active on meshes.</li>
                 <li><strong>Rename channels</strong>: rename UV chan using the following pattern: `UVMap, UV2, UV3, UV...`.</li>
